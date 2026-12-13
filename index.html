@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ghat Roasters – Fresh coffee, roasted to order</title>
+  <meta name="description" content="Small-batch coffee roasted when you order and delivered across India in 48 hours.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Ghat Roasters home">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#F4B13E"/><path d="M8 18c0-6 4-10 12-10 0 8-4 12-12 12z" fill="#12413E"/></svg>
+      Ghat Roasters
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#coffees">Coffees</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#coffees">Order beans</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Coffee roasted the day you order it.</h1>
+        <p>Single-estate beans from Chikmagalur and Araku, roasted in small batches in Pune and at your door within 48 hours.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#coffees">Choose your beans</a>
+          <a class="link" href="#how">See how it works</a>
+        </div>
+      </div>
+
+      <aside class="roast-card" aria-label="Today's roast">
+        <p class="roast-day">Roasting today</p>
+        <h2>Chikmagalur Washed</h2>
+        <dl>
+          <div><dt>Notes</dt><dd>Jaggery, orange peel, cocoa</dd></div>
+          <div><dt>Roast</dt><dd>Medium</dd></div>
+          <div><dt>Best for</dt><dd>Pour-over, AeroPress</dd></div>
+        </dl>
+        <p class="price">₹449 <span>/ 250 g</span></p>
+      </aside>
+    </section>
+
+    <section class="steps" id="how">
+      <h2>From roaster to cup in three steps</h2>
+      <ol>
+        <li><h3>Pick a coffee</h3><p>Choose a roast and a grind for your brewer.</p></li>
+        <li><h3>We roast it</h3><p>Your batch goes into the drum only after you order.</p></li>
+        <li><h3>Brew within days</h3><p>Beans arrive at peak flavour, sealed and dated.</p></li>
+      </ol>
+    </section>
+
+    <section class="coffees" id="coffees">
+      <h2>Three coffees to start with</h2>
+      <div class="coffee-grid">
+        <article><h3>Chikmagalur Washed</h3><p>Sweet and round. A good everyday cup.</p></article>
+        <article><h3>Araku Natural</h3><p>Fruity and bright, with a berry finish.</p></article>
+        <article><h3>Monsoon Malabar</h3><p>Low acidity, heavy body, great with milk.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div>
+      <p class="footer-brand">Ghat Roasters</p>
+      <p>Pimpri-Chinchwad, Maharashtra</p>
+    </div>
+    <ul class="social" aria-label="Social links">
+      <li><a href="https://instagram.com" rel="noopener">Instagram</a></li>
+      <li><a href="https://x.com" rel="noopener">X</a></li>
+      <li><a href="https://youtube.com" rel="noopener">YouTube</a></li>
+      <li><a href="https://linkedin.com" rel="noopener">LinkedIn</a></li>
+    </ul>
+    <p class="copy">&copy; 2026 Ghat Roasters</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    nav.addEventListener('click', e => {
+      if (e.target.tagName === 'A') { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }
+    });
+  </script>
+</body>
+</html>
